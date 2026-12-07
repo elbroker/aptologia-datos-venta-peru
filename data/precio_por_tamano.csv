@@ -1,0 +1,93 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+Arequipa (Perú),venta,40-69,40,306432,5667,88092,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-arequipa-peru,diciembre de 2026
+Arequipa (Perú),venta,70-99,204,393375,4524,113087,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-arequipa-peru,diciembre de 2026
+Arequipa (Perú),venta,100-149,375,513000,4275,147476,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-arequipa-peru,diciembre de 2026
+Arequipa (Perú),venta,150+,553,969000,4127,278566,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-arequipa-peru,diciembre de 2026
+"Ate, Lima (Perú)",venta,40-69,34,327260,6170,94080,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-ate-lima-peru,diciembre de 2026
+"Ate, Lima (Perú)",venta,70-99,40,405248,5307,116500,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-ate-lima-peru,diciembre de 2026
+"Ate, Lima (Perú)",venta,100-149,31,646000,5164,185711,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-ate-lima-peru,diciembre de 2026
+"Ate, Lima (Perú)",venta,150+,47,1043557,4327,300000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-ate-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,<40,35,385000,11866,110679,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,40-69,273,484211,10102,139200,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,70-99,193,680000,8296,195485,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,100-149,93,1007624,8532,289670,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,150+,120,1884000,8311,541609,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranco-lima-peru,diciembre de 2026
+Callao (Perú),venta,40-69,52,238727,4021,68629,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-callao-peru,diciembre de 2026
+Callao (Perú),venta,70-99,47,304000,3957,87393,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-callao-peru,diciembre de 2026
+Callao (Perú),venta,100-149,53,412500,3403,118585,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-callao-peru,diciembre de 2026
+Callao (Perú),venta,150+,88,759479,3585,218334,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-callao-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,<40,48,237800,7834,68362,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,40-69,325,366911,6753,105479,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,70-99,159,473777,6203,136201,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,100-149,45,556564,5311,160000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,150+,49,892185,3681,256484,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cerro Colorado, Arequipa (Perú)",venta,70-99,38,355340,4090,102153,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cerro-colorado-arequipa-peru,diciembre de 2026
+"Cerro Colorado, Arequipa (Perú)",venta,100-149,69,504900,4223,145148,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cerro-colorado-arequipa-peru,diciembre de 2026
+"Cerro Colorado, Arequipa (Perú)",venta,150+,45,997150,4163,286659,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-cerro-colorado-arequipa-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,<40,36,264340,7253,75992,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-chorrillos-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,40-69,207,357000,6067,102630,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-chorrillos-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,70-99,118,494786,5940,142240,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-chorrillos-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,100-149,62,593663,4832,170665,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-chorrillos-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,150+,112,1269661,4726,365000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-chorrillos-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",venta,40-69,243,411967,7313,118432,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-jesus-maria-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",venta,70-99,241,564395,6975,162251,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-jesus-maria-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",venta,100-149,54,749491,6236,215462,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-jesus-maria-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",venta,150+,38,991436,5297,285016,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-jesus-maria-lima-peru,diciembre de 2026
+Lima (Perú),venta,<40,408,280614,8468,80670,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,40-69,4376,418000,7434,120166,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,70-99,4897,585000,7143,168175,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,100-149,4727,877200,7320,252176,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,150+,8109,1640100,6712,471493,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",venta,40-69,233,410500,7376,118010,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lince-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",venta,70-99,232,564675,7072,162332,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lince-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",venta,100-149,79,788753,6957,226749,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lince-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",venta,150+,42,1147889,6344,329993,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-lince-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",venta,70-99,78,297583,3797,85549,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-los-olivos-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",venta,100-149,48,416675,3394,119785,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-los-olivos-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",venta,150+,57,869631,3583,250000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-los-olivos-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",venta,40-69,248,445041,8119,127939,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-magdalena-del-mar-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",venta,70-99,291,578707,7182,166366,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-magdalena-del-mar-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",venta,100-149,119,821786,6957,236246,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-magdalena-del-mar-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",venta,150+,70,1162855,5669,334296,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-magdalena-del-mar-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,40-69,395,587000,9836,168750,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,70-99,964,765275,8954,220000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,100-149,1272,1013063,8507,291234,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,150+,1430,1767180,8238,508026,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-miraflores-lima-peru,diciembre de 2026
+Perú,venta,<40,418,280614,8487,80670,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-peru,diciembre de 2026
+Perú,venta,40-69,4469,416381,7385,119700,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-peru,diciembre de 2026
+Perú,venta,70-99,5154,573864,7018,164974,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-peru,diciembre de 2026
+Perú,venta,100-149,5169,852750,7115,245147,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-peru,diciembre de 2026
+Perú,venta,150+,8776,1579600,6527,454101,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",venta,40-69,187,389000,6588,111829,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-pueblo-libre-lima-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",venta,70-99,214,506249,6377,145536,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-pueblo-libre-lima-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",venta,100-149,71,700000,5957,201235,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-pueblo-libre-lima-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",venta,150+,62,1130776,5630,325073,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-pueblo-libre-lima-peru,diciembre de 2026
+"San Bartolo, Lima (Perú)",venta,40-69,57,382000,6377,109817,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-bartolo-lima-peru,diciembre de 2026
+"San Bartolo, Lima (Perú)",venta,70-99,54,508500,6372,146183,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-bartolo-lima-peru,diciembre de 2026
+"San Bartolo, Lima (Perú)",venta,100-149,58,680486,5909,195625,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-bartolo-lima-peru,diciembre de 2026
+"San Bartolo, Lima (Perú)",venta,150+,53,1053000,5380,302715,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-bartolo-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",venta,40-69,41,472500,8406,135833,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-borja-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",venta,70-99,158,701000,8013,201522,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-borja-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",venta,100-149,341,924300,7480,265716,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-borja-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",venta,150+,616,1617514,6723,465000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-borja-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",venta,40-69,321,510288,9711,146697,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",venta,70-99,251,753000,9208,216471,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",venta,100-149,441,1088640,8741,312960,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",venta,150+,1630,2356000,9170,677299,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-isidro-lima-peru,diciembre de 2026
+"San Martín de Porres, Lima (Perú)",venta,70-99,45,261000,3055,75032,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-martin-de-porres-lima-peru,diciembre de 2026
+"San Martín de Porres, Lima (Perú)",venta,100-149,44,391000,3265,112404,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-martin-de-porres-lima-peru,diciembre de 2026
+"San Martín de Porres, Lima (Perú)",venta,150+,45,640000,2467,183986,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-martin-de-porres-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,<40,49,228390,7135,65657,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-miguel-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,40-69,370,362183,6448,104120,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-miguel-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,70-99,327,460000,5859,132240,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-miguel-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,100-149,118,619719,5159,178156,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-miguel-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,150+,89,1076250,5256,309398,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-san-miguel-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",venta,40-69,274,446805,8021,128447,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",venta,70-99,567,589000,7065,169325,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",venta,100-149,1123,825000,6840,237170,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",venta,150+,2095,1500000,6454,431217,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-santiago-de-surco-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",venta,<40,46,287500,8468,82650,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-surquillo-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",venta,40-69,354,409100,7207,117607,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-surquillo-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",venta,70-99,272,524280,6560,150719,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-surquillo-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",venta,100-149,96,716006,5941,205836,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-surquillo-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",venta,150+,38,941705,5345,270720,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-venta-surquillo-lima-peru,diciembre de 2026

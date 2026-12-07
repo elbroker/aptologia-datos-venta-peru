@@ -1,0 +1,113 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+Arequipa (Perú),venta,todos,1221,605263,434500.0,956670.0,174000,4328.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-arequipa-peru,diciembre de 2026
+Arequipa (Perú),venta,Apartamentos,702,500250,,,143811,4075.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-arequipa-peru,diciembre de 2026
+Arequipa (Perú),venta,Casas,397,1008772,,,290000,4436.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-arequipa-peru,diciembre de 2026
+Arequipa (Perú),venta,Otros,119,521779,,,150000,5673.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-arequipa-peru,diciembre de 2026
+"Ate, Lima (Perú)",venta,todos,156,452304,343280.0,845450.0,130028,5377.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-ate-lima-peru,diciembre de 2026
+"Ate, Lima (Perú)",venta,Apartamentos,105,405000,,,116429,5307.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-ate-lima-peru,diciembre de 2026
+"Ate, Lima (Perú)",venta,Casas,48,1064000,,,305877,5429.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-ate-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,todos,718,653461,469150.0,937750.0,187856,9275.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,Apartamentos,636,664337,,,190982,9092.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,Casas,30,1278242,,,367467,,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",venta,Estudios y apartaestudios,52,444650,,,127827,10899.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-barranco-lima-peru,diciembre de 2026
+"Bellavista, Callao (Perú)",venta,todos,60,457083,309500.0,850560.0,131401,4207.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-bellavista-callao-peru,diciembre de 2026
+"Bellavista, Callao (Perú)",venta,Apartamentos,36,370463,,,106500,4097.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-bellavista-callao-peru,diciembre de 2026
+"Breña, Lima (Perú)",venta,todos,130,383079,315019.0,458250.0,110127,5504.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-brena-lima-peru,diciembre de 2026
+"Breña, Lima (Perú)",venta,Apartamentos,122,382638,,,110000,5637.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-brena-lima-peru,diciembre de 2026
+Callao (Perú),venta,todos,249,385000,260000.0,647000.0,110679,3739.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-callao-peru,diciembre de 2026
+Callao (Perú),venta,Apartamentos,142,293935,,,84500,3811.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-callao-peru,diciembre de 2026
+Callao (Perú),venta,Casas,104,731545,,,210303,3658.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-callao-peru,diciembre de 2026
+"Carabayllo, Lima (Perú)",venta,todos,65,318032,210000.0,400030.0,91427,2200.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-carabayllo-lima-peru,diciembre de 2026
+"Carabayllo, Lima (Perú)",venta,Casas,57,330425,,,94990,2163.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-carabayllo-lima-peru,diciembre de 2026
+"Cayma, Arequipa (Perú)",venta,todos,237,772179,558600.0,1163465.0,221985,4985.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cayma-arequipa-peru,diciembre de 2026
+"Cayma, Arequipa (Perú)",venta,Apartamentos,181,646000,,,185711,4788.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cayma-arequipa-peru,diciembre de 2026
+"Cayma, Arequipa (Perú)",venta,Casas,55,1326000,,,381196,6648.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cayma-arequipa-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,todos,631,409950,329642.0,494201.0,117852,6495.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,Apartamentos,579,398761,,,114635,6532.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cercado de Lima, Lima (Perú)",venta,Casas,47,984000,,,282879,4957.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cercado-de-lima-lima-peru,diciembre de 2026
+"Cerro Colorado, Arequipa (Perú)",venta,todos,171,492750,391125.0,688720.0,141655,4223.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cerro-colorado-arequipa-peru,diciembre de 2026
+"Cerro Colorado, Arequipa (Perú)",venta,Apartamentos,145,468557,,,134700,4222.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cerro-colorado-arequipa-peru,diciembre de 2026
+"Chaclacayo, Lima (Perú)",venta,todos,61,1043557,581250.0,1565336.0,300000,2895.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-chaclacayo-lima-peru,diciembre de 2026
+"Chaclacayo, Lima (Perú)",venta,Casas,59,1100000,,,316226,2895.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-chaclacayo-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,todos,541,445000,331000.0,760280.0,127928,5836.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-chorrillos-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,Apartamentos,438,390748,,,112331,6185.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-chorrillos-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",venta,Casas,96,1201000,,,345261,4639.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-chorrillos-lima-peru,diciembre de 2026
+"Cieneguilla, Lima (Perú)",venta,todos,52,2225625,1431640.0,2956745.0,639819,2569.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cieneguilla-lima-peru,diciembre de 2026
+"Cieneguilla, Lima (Perú)",venta,Casas,52,2225625,,,639819,2569.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-cieneguilla-lima-peru,diciembre de 2026
+"Comas, Lima (Perú)",venta,todos,66,330460,225556.0,690052.0,95000,2403.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-comas-lima-peru,diciembre de 2026
+"Comas, Lima (Perú)",venta,Casas,43,622656,,,179000,2295.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-comas-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",venta,todos,619,509000,415509.0,614091.0,146326,7055.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-jesus-maria-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",venta,Apartamentos,593,504386,,,145000,7055.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-jesus-maria-lima-peru,diciembre de 2026
+"José Luis Bustamante y Rivero, Arequipa (Perú)",venta,todos,71,514822,328000.0,747500.0,148000,3674.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-jose-luis-bustamante-y-rivero-arequipa-peru,diciembre de 2026
+"José Luis Bustamante y Rivero, Arequipa (Perú)",venta,Apartamentos,46,408250,,,117363,3370.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-jose-luis-bustamante-y-rivero-arequipa-peru,diciembre de 2026
+"La Molina, Lima (Perú)",venta,todos,1303,2782819,1808832.0,4486500.0,800000,5512.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-la-molina-lima-peru,diciembre de 2026
+"La Molina, Lima (Perú)",venta,Apartamentos,164,755000,,,217046,5732.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-la-molina-lima-peru,diciembre de 2026
+"La Molina, Lima (Perú)",venta,Casas,1139,3230000,,,928555,5462.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-la-molina-lima-peru,diciembre de 2026
+"La Perla, Callao (Perú)",venta,todos,84,416350,283750.0,666900.0,119692,3919.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-la-perla-callao-peru,diciembre de 2026
+"La Perla, Callao (Perú)",venta,Apartamentos,60,335976,,,96586,3885.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-la-perla-callao-peru,diciembre de 2026
+"La Victoria, Lima (Perú)",venta,todos,317,438000,350991.0,529373.0,125915,7063.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-la-victoria-lima-peru,diciembre de 2026
+"La Victoria, Lima (Perú)",venta,Apartamentos,287,430998,,,123903,7154.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-la-victoria-lima-peru,diciembre de 2026
+Lima (Perú),venta,todos,23333,790272,488900.0,1332000.0,227186,7149.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,Apartamentos,19112,735000,,,211297,7300.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,Casas,3190,1752500,,,503806,5706.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,Estudios y apartaestudios,178,452295,,,130025,9566.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lima-peru,diciembre de 2026
+Lima (Perú),venta,Otros,853,626134,,,180000,7323.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",venta,todos,611,517625,405741.0,694727.0,148806,7201.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lince-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",venta,Apartamentos,576,514104,,,147794,7201.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lince-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",venta,todos,207,365200,274375.0,594785.0,104987,3729.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-los-olivos-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",venta,Apartamentos,157,304000,,,87393,3700.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-los-olivos-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",venta,Casas,50,885500,,,254562,4196.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-los-olivos-lima-peru,diciembre de 2026
+"Lurigancho, Lima (Perú)",venta,todos,32,565260,242500.0,1067188.0,162500,2969.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lurigancho-lima-peru,diciembre de 2026
+"Lurín, Lima (Perú)",venta,todos,69,1142400,703000.0,1704477.0,328415,3281.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lurin-lima-peru,diciembre de 2026
+"Lurín, Lima (Perú)",venta,Casas,64,1241000,,,356761,2922.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-lurin-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",venta,todos,754,559716,447000.0,765275.0,160906,7319.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-magdalena-del-mar-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",venta,Apartamentos,727,556564,,,160000,7336.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-magdalena-del-mar-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,todos,4106,1021990,769862.0,1536761.0,293800,8717.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,Apartamentos,3866,997855,,,286862,8749.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,Casas,209,2448000,,,703747,7596.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",venta,Estudios y apartaestudios,31,695587,,,199966,9993.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-miraflores-lima-peru,diciembre de 2026
+Perú,venta,todos,24877,774180,481000.0,1300000.0,222560,7009.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-peru,diciembre de 2026
+Perú,venta,Apartamentos,19954,715000,,,205547,7193.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-peru,diciembre de 2026
+Perú,venta,Casas,3743,1575000,,,452778,5439.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-peru,diciembre de 2026
+Perú,venta,Estudios y apartaestudios,183,445919,,,128192,9415.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-peru,diciembre de 2026
+Perú,venta,Otros,997,574000,,,165013,6882.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",venta,todos,561,478830,395000.0,620000.0,137653,6375.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-pueblo-libre-lima-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",venta,Apartamentos,516,459271,,,132030,6394.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-pueblo-libre-lima-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",venta,Casas,45,1235800,,,355266,5867.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-pueblo-libre-lima-peru,diciembre de 2026
+"Punta Hermosa, Lima (Perú)",venta,todos,159,1096000,824410.0,1556260.0,315076,7048.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-punta-hermosa-lima-peru,diciembre de 2026
+"Punta Hermosa, Lima (Perú)",venta,Apartamentos,104,959297,,,275777,7167.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-punta-hermosa-lima-peru,diciembre de 2026
+"Punta Hermosa, Lima (Perú)",venta,Casas,53,1711200,,,491933,6703.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-punta-hermosa-lima-peru,diciembre de 2026
+"Punta Negra, Lima (Perú)",venta,todos,33,973987,557130.0,1217483.0,280000,3465.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-punta-negra-lima-peru,diciembre de 2026
+"Rímac, Lima (Perú)",venta,todos,30,331080,241834.0,434954.0,95178,,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-rimac-lima-peru,diciembre de 2026
+"Sachaca, Arequipa (Perú)",venta,todos,68,692535,408893.0,990590.0,199089,3841.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-sachaca-arequipa-peru,diciembre de 2026
+"Sachaca, Arequipa (Perú)",venta,Apartamentos,34,424375,,,121999,3669.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-sachaca-arequipa-peru,diciembre de 2026
+"Sachaca, Arequipa (Perú)",venta,Casas,34,969493,,,278708,4745.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-sachaca-arequipa-peru,diciembre de 2026
+"San Bartolo, Lima (Perú)",venta,todos,222,606771,424250.0,806000.0,174433,6069.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-bartolo-lima-peru,diciembre de 2026
+"San Bartolo, Lima (Perú)",venta,Apartamentos,198,573328,,,164819,6094.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-bartolo-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",venta,todos,1193,1120000,806000.0,1646500.0,321976,7182.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-borja-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",venta,Apartamentos,1057,1043557,,,300000,7222.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-borja-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",venta,Casas,136,2261041,,,650000,6763.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-borja-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",venta,todos,2675,1530551,904416.0,2678732.0,440000,9199.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",venta,Apartamentos,2388,1390984,,,399878,9197.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",venta,Casas,270,3882500,,,1116134,9192.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-isidro-lima-peru,diciembre de 2026
+"San Juan de Lurigancho, Lima (Perú)",venta,todos,97,504386,338560.0,805000.0,145000,3411.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-juan-de-lurigancho-lima-peru,diciembre de 2026
+"San Juan de Lurigancho, Lima (Perú)",venta,Casas,69,695400,,,199912,3469.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-juan-de-lurigancho-lima-peru,diciembre de 2026
+"San Juan de Miraflores, Lima (Perú)",venta,todos,64,442711,282000.0,626351.0,127270,3500.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-juan-de-miraflores-lima-peru,diciembre de 2026
+"San Juan de Miraflores, Lima (Perú)",venta,Casas,35,591349,,,170000,3500.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-juan-de-miraflores-lima-peru,diciembre de 2026
+"San Luis, Lima (Perú)",venta,todos,35,430100,340198.0,739186.0,123644,5590.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-luis-lima-peru,diciembre de 2026
+"San Martín de Porres, Lima (Perú)",venta,todos,167,316200,223052.0,569178.0,90901,3024.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-martin-de-porres-lima-peru,diciembre de 2026
+"San Martín de Porres, Lima (Perú)",venta,Apartamentos,108,252500,,,72588,2986.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-martin-de-porres-lima-peru,diciembre de 2026
+"San Martín de Porres, Lima (Perú)",venta,Casas,59,618750,,,177877,3730.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-martin-de-porres-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,todos,961,429034,347000.0,525000.0,123338,6099.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-miguel-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,Apartamentos,885,419350,,,120554,6097.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-miguel-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",venta,Casas,71,1140000,,,327725,6113.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-san-miguel-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",venta,todos,4088,1008772,692231.0,1550425.0,290000,6718.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",venta,Apartamentos,3564,928766,,,267000,6713.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",venta,Casas,515,2000000,,,574957,6740.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-santiago-de-surco-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",venta,todos,811,472000,392267.0,571625.0,135690,6825.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-surquillo-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",venta,Apartamentos,793,467200,,,134310,6835.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-surquillo-lima-peru,diciembre de 2026
+"Villa María del Triunfo, Lima (Perú)",venta,todos,38,323751,240750.0,519909.0,93071,2413.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-villa-maria-del-triunfo-lima-peru,diciembre de 2026
+"Villa María del Triunfo, Lima (Perú)",venta,Casas,34,339500,,,97599,2430.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-villa-maria-del-triunfo-lima-peru,diciembre de 2026
+"Yanahuara, Arequipa (Perú)",venta,todos,117,795500,519684.0,1050800.0,228689,4958.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-yanahuara-arequipa-peru,diciembre de 2026
+"Yanahuara, Arequipa (Perú)",venta,Apartamentos,73,587520,,,168899,4751.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-yanahuara-arequipa-peru,diciembre de 2026
+"Yanahuara, Arequipa (Perú)",venta,Casas,43,1152000,,,331175,5144.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-venta-yanahuara-arequipa-peru,diciembre de 2026
